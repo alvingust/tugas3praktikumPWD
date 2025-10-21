@@ -1,0 +1,87 @@
+/* Style umum */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Header */
+header {
+    background-color: #4CAF50;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Navigasi */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #f0a500;
+    padding: 10px 20px;
+}
+
+nav .logo {
+    font-weight: bold;
+    font-size: 20px;
+    color: white;
+}
+
+nav .menu a {
+    color: white;
+    text-decoration: none;
+    margin-left: 15px;
+    font-weight: bold;
+}
+
+nav .menu a:hover {
+    text-decoration: underline;
+}
+
+/* Section menggunakan grid */
+section {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 20px;
+    padding: 20px;
+    background-color: #f3f3f3;
+}
+
+/* Article dan Aside */
+article {
+    background-color: #d9e8ff;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+aside {
+    background-color: #ffe6b3;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+/* Footer */
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* Responsif */
+@media (max-width: 768px) {
+    section {
+        grid-template-columns: 1fr;
+    }
+
+    nav {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav .menu {
+        margin-top: 10px;
+    }
+}
